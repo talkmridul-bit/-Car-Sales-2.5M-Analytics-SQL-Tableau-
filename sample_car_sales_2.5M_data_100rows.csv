@@ -1,0 +1,110 @@
+Salesperson,Customer Name,Car Make,Car Model,Car Year,Total_Gross_Sales,Avg_Commission_Rate,Total_Commission_Earned
+Brenda Barnes,Joseph Williams,Toyota,Corolla,2022,75659,0.090000,7263.74
+Mary Smith,James Green,Toyota,Civic,2019,70433,0.090000,5561.04
+James Smith,Virginia Singh,Nissan,Civic,2011,55259,0.060000,3042.06
+Bradley Jackson,Heather Campbell,Honda,Civic,2015,50000,0.090000,4532.08
+Ashley West,Kathryn Smith,Ford,Civic,2017,50000,0.100000,5026.75
+Ann Peterson,Christy Washington,Toyota,F-150,2020,50000,0.100000,4941.70
+Anthony Jackson,Ashley Jackson,Chevrolet,Silverado,2015,50000,0.090000,4512.28
+Ashley Carey,Nathan Carroll,Honda,Silverado,2014,50000,0.130000,6254.36
+Alexander Fisher,Krista Burch,Chevrolet,Civic,2013,50000,0.070000,3440.32
+James Carr,Mr. Ryan Phillips,Honda,Corolla,2010,50000,0.080000,3910.34
+Jennifer Beltran,Amy Moore,Toyota,Altima,2010,50000,0.060000,3035.65
+Jesse Crawford,Jennifer Powell,Honda,Corolla,2019,50000,0.060000,2756.79
+Joanna Hickman,Karen Diaz,Toyota,Altima,2016,50000,0.130000,6585.15
+Patricia Key,Jason Boyer,Nissan,Altima,2013,50000,0.080000,3944.20
+Rachel Chen,Brittany Gillespie,Honda,F-150,2022,50000,0.110000,5711.31
+Randall Burgess,Deborah Brennan,Honda,Civic,2015,50000,0.140000,6892.82
+Regina Sanford,Theodore Young,Toyota,Civic,2016,50000,0.110000,5283.50
+Richard Gonzales,Misty Lee,Chevrolet,Civic,2016,50000,0.110000,5498.90
+Sandra Nixon,Kenneth Barnes,Ford,Altima,2021,50000,0.140000,7063.91
+Sarah Beasley,Christopher Brown,Chevrolet,Altima,2021,50000,0.060000,3234.46
+Sarah Contreras,Ashley Hoffman,Nissan,Civic,2016,50000,0.060000,3126.54
+Julia Holland,Kathryn Lowery,Chevrolet,Corolla,2018,50000,0.050000,2608.55
+Julie Bell,Susan Moses,Toyota,Altima,2022,50000,0.140000,6845.52
+Kristin Herring,Kristine Long,Honda,Altima,2022,50000,0.130000,6646.62
+Leslie Brown,Amy Ramos,Ford,Civic,2012,50000,0.100000,4925.98
+Steven Jackson,Trevor Gonzalez,Toyota,F-150,2018,50000,0.080000,3788.23
+Sue Lynn,Allen Kim,Honda,Civic,2012,50000,0.050000,2622.39
+Tara Fuentes,David Molina,Chevrolet,F-150,2019,50000,0.060000,2779.32
+Tim Wise,Kevin Mason,Honda,Civic,2017,50000,0.090000,4615.28
+Tina Murray,David Kelly,Toyota,F-150,2013,50000,0.150000,7381.31
+Todd Clark,Lisa Murphy,Ford,F-150,2013,50000,0.070000,3396.40
+Todd Grimes,Katrina Rodgers,Chevrolet,Altima,2016,50000,0.050000,2690.02
+Tom Johnston,Samuel Henderson,Ford,Corolla,2015,50000,0.150000,7470.70
+Mariah Graham,Steven Harrington,Chevrolet,F-150,2022,50000,0.070000,3692.01
+Michael Cross,Angel Miller,Nissan,Silverado,2020,50000,0.060000,3020.37
+Michael Evans,Cameron Hubbard,Ford,Corolla,2019,50000,0.150000,7320.44
+Mike Alvarez,Robert Morris,Toyota,Altima,2010,50000,0.080000,3843.00
+Morgan Patterson,Luke Moss,Honda,Corolla,2018,50000,0.090000,4428.83
+Mr. James Price,Virginia Hart,Ford,Altima,2022,50000,0.060000,3023.67
+Nathan Murphy,Philip Kane,Ford,Civic,2014,50000,0.060000,2781.99
+Catherine Wright,Angela Ramos,Ford,Civic,2021,50000,0.120000,6161.92
+Christina Moore,Tanya Nielsen,Honda,Silverado,2020,50000,0.080000,4097.67
+Christopher Thompson,Cody Smith,Toyota,Silverado,2011,50000,0.140000,7130.88
+Danielle Hubbard DDS,Tanya Moreno,Nissan,Silverado,2014,50000,0.100000,4873.47
+David Berger,Daniel Velasquez,Chevrolet,Corolla,2022,50000,0.100000,5121.68
+David Harris,Nancy Whitaker,Chevrolet,F-150,2014,50000,0.090000,4572.78
+David Mora,Brittany Rivas,Ford,Altima,2014,50000,0.120000,5769.32
+Debra Lee,Amy King,Chevrolet,Altima,2014,50000,0.070000,3602.88
+Debra Perkins,Whitney Santos,Ford,F-150,2015,50000,0.150000,7381.68
+Donald Bates,Gary Compton,Toyota,F-150,2010,50000,0.100000,5054.58
+Dr. Angela Becker,Keith Cook,Nissan,F-150,2013,50000,0.110000,5455.96
+Dr. Cory King,Krystal Jones,Toyota,Altima,2016,50000,0.120000,5839.89
+Dustin Parker,Rickey Smith,Nissan,Altima,2020,50000,0.130000,6507.17
+Edward Thompson,Logan Hobbs,Ford,Civic,2017,50000,0.110000,5273.68
+Elizabeth Carson,Thomas Gonzalez,Nissan,F-150,2014,50000,0.060000,2830.55
+Elizabeth Montgomery,Jordan Smith,Nissan,Silverado,2012,50000,0.130000,6677.69
+Eric Johnson,Amy Knight,Nissan,Altima,2011,50000,0.140000,6896.98
+Erica Mejia,Travis Orr,Nissan,F-150,2014,50000,0.140000,7197.53
+Fernando Jennings,Scott Townsend,Chevrolet,Corolla,2013,50000,0.140000,7240.71
+Garrett Horn,Jack Kelly,Ford,Altima,2010,50000,0.130000,6575.31
+Hailey Simon,Gloria Allison,Ford,Altima,2017,50000,0.130000,6571.75
+Alexander Hogan,Jeffrey Harris,Ford,Silverado,2016,49999,0.100000,4855.08
+Adam Wallace,David Harris,Honda,Silverado,2020,49999,0.060000,2884.45
+Allen Austin,Jason Orr,Chevrolet,Silverado,2020,49999,0.110000,5630.09
+Ana Bass,Nicholas Jones,Nissan,Altima,2011,49999,0.090000,4720.39
+Ashley Miller,Gary Baker,Honda,F-150,2016,49999,0.130000,6530.98
+Annette Nelson,Karen Novak,Ford,F-150,2012,49999,0.130000,6715.53
+Barbara Ward,Alexandra Anderson,Nissan,Silverado,2015,49999,0.120000,5833.74
+Bethany Browning,Marie Gray,Toyota,Silverado,2020,49999,0.130000,6383.46
+Jessica Pugh,Tracey Harding,Ford,Corolla,2018,49999,0.110000,5678.03
+Jason Suarez,Matthew Williams,Ford,Corolla,2015,49999,0.060000,3018.88
+Jason Velazquez,Jeffrey Lewis,Chevrolet,Altima,2020,49999,0.070000,3734.30
+James Cruz,Chris Compton,Chevrolet,Civic,2018,49999,0.140000,6843.63
+Jason Howard,Jeffrey Newman,Chevrolet,Altima,2017,49999,0.090000,4328.53
+Jason Roberts,Pedro Odonnell,Ford,Altima,2019,49999,0.090000,4278.46
+Sarah Berger,Lori Stafford,Nissan,Corolla,2018,49999,0.130000,6701.70
+Scott Odonnell,Leslie Fuller,Nissan,Silverado,2013,49999,0.090000,4432.76
+Robert Burton,Ryan Mason,Toyota,Silverado,2015,49999,0.120000,6218.22
+Ronald Jackson,George Roberts,Honda,F-150,2018,49999,0.050000,2678.47
+Reginald Miller,Daniel Jackson,Nissan,Altima,2015,49999,0.090000,4279.38
+Selena Young,Tiffany Mclaughlin,Nissan,F-150,2011,49999,0.130000,6740.62
+Laurie Anderson,Diana Johnson,Chevrolet,F-150,2013,49999,0.120000,6190.18
+Lisa Blevins,Tammy Diaz,Honda,Silverado,2019,49999,0.140000,7208.73
+Kurt Murphy,Chelsea Miller,Ford,F-150,2018,49999,0.120000,5809.79
+Kimberly Clark DDS,Robin Gallegos,Ford,Silverado,2013,49999,0.100000,5015.47
+Kimberly Crane,Beth Horne,Chevrolet,Altima,2013,49999,0.050000,2714.04
+Kimberly Ramos,Dorothy Molina,Chevrolet,Civic,2012,49999,0.100000,5186.39
+Kristin Brewer,Jessica Moore,Chevrolet,Altima,2015,49999,0.090000,4533.76
+Katie Taylor,Chad Williams,Ford,Altima,2021,49999,0.080000,3951.12
+Kayla Leonard,Mary Sullivan,Chevrolet,F-150,2018,49999,0.130000,6722.02
+Toni Wallace,Christopher Shaffer Jr.,Toyota,Civic,2013,49999,0.120000,6000.92
+Timothy James,Rebecca Shelton,Ford,Corolla,2011,49999,0.100000,5182.74
+Timothy Grimes,Annette Ramirez,Ford,Silverado,2010,49999,0.060000,3097.56
+Tyrone Rosales,Juan Smith,Chevrolet,Altima,2018,49999,0.140000,6935.38
+Wayne Blanchard,Michael Simon,Chevrolet,Silverado,2014,49999,0.110000,5425.37
+Wesley Greene,Laura Howard,Nissan,Civic,2016,49999,0.090000,4438.88
+Tara Cherry,Jimmy Parker,Ford,Corolla,2020,49999,0.150000,7353.15
+Tara Hickman,David Parker,Honda,Civic,2011,49999,0.150000,7420.03
+Tammy Romero,David Moore,Ford,Civic,2014,49999,0.120000,6242.07
+Mr. Michael Lloyd,Tamara Knight,Honda,Silverado,2021,49999,0.120000,5948.66
+Mr. Bradley Mullins Jr.,Nicole Clay,Chevrolet,Civic,2012,49999,0.130000,6657.21
+Michael Hall,Amanda Mayo,Nissan,Civic,2014,49999,0.050000,2556.01
+Michael Hall,Chad Peterson,Chevrolet,Corolla,2013,49999,0.090000,4516.45
+Michael Harrell,Javier Turner,Honda,Silverado,2018,49999,0.100000,4780.30
+Michael Luna,Ana Santiago,Toyota,Civic,2015,49999,0.110000,5348.29
+Michael Sandoval,Gloria Young,Nissan,Civic,2016,49999,0.120000,5904.13
+Melanie Barnes,Steven Molina,Honda,F-150,2017,49999,0.090000,4410.15
+Melanie Kelley,Amy Russell,Chevrolet,Corolla,2011,49999,0.050000,2596.45
+Melissa Donovan,James Matthews,Nissan,Altima,2011,49999,0.100000,5229.99
